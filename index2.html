@@ -110,6 +110,8 @@
     display: grid; place-items: center;
   }
   .mark img, .mark svg { width: 64px; height: 64px; display: block; }
+  .row.full { grid-template-columns: 4.5rem 256px 1fr auto; }
+  .mark-full img { width: 256px; height: 256px; display: block; }
   .row h3 {
     font-family: var(--serif); font-weight: 400;
     font-size: clamp(1.5rem, 2.6vw, 2rem); margin: 0 0 .4rem; line-height: 1.15;
@@ -142,6 +144,9 @@
     .mark { width: 64px; height: 64px; }
     .mark img, .mark svg { width: 44px; height: 44px; }
     .row .go { grid-column: 2; justify-self: start; }
+    .row.full { grid-template-columns: 1fr; }
+    .row.full .go { grid-column: 1; }
+    .mark-full img { width: 192px; height: 192px; }
     .topbar nav { display: none; }
   }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
@@ -174,9 +179,9 @@
     <p class="eyebrow">What we make</p>
     <h2>Three products, one workshop.</h2>
 
-    <article class="row">
+    <article class="row full">
       <div class="num">01</div>
-      <div class="mark"><img src="img/scrybert-orb.png" alt="Scrybert logo" width="64" height="64"></div>
+      <div class="mark-full"><img src="img/scrybert-orb.png" alt="Scrybert logo" width="256" height="256"></div>
       <div>
         <h3>Scrybert</h3>
         <p>Scrybert records your conversations and turns them into notes. Summaries, to-dos and the people you met land on their own. Your words stay yours.</p>
